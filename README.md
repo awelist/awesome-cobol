@@ -48,6 +48,7 @@ Tools, preprocessors, and middleware for querying databases and parsing fixed-wi
 - [esqlOC](https://github.com/esqloc/esqloc) — Embedded SQL preprocessor enabling GnuCOBOL programs to interact with PostgreSQL, MariaDB, SQLite, and DB2.
 - [Cobxref](https://sourceforge.net/projects/cobxref/) — Open-source cross-reference utility for GnuCOBOL that parses source files and copybooks to trace variable definitions and procedure usages.
 - [COBOL Copybook Parser](https://github.com/cbparser) — Open-source utilities for converting fixed-width COBOL copybook layouts into JSON, CSV, and XML formats.
+- [Mainframe KIT Copybook Viewer](https://mainframekit.com/tools/copybook-viewer/) — Free browser-based tool that shows the field positions, lengths and types of a COBOL copybook and exports the layout to JSON, SQL, Java or Python; runs locally, nothing is uploaded.
 
 ## IDE Extensions & Developer Tools
 
