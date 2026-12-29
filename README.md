@@ -4,6 +4,12 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
+> A curated list of resources for COBOL, open-source compilers, mainframe emulators, database connectivity engines, copybook processing, IDE extensions, and legacy modernization frameworks.
+
+COBOL (Common Business-Oriented Language) is a compiled, imperative language designed for business, finance, and administrative processing across enterprise and mainframe systems. Engineered for high-precision decimal arithmetic, fixed-width file layouts, and reliable batch/transactional execution, COBOL powers core banking infrastructure, insurance backends, and government systems worldwide. This list is intended for mainframe engineers, enterprise software developers, modernization specialists, and systems programmers.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Compilers & Runtimes](#compilers-runtimes)
@@ -15,12 +21,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of resources for COBOL, open-source compilers, mainframe emulators, database connectivity engines, copybook processing, IDE extensions, and legacy modernization frameworks.
-
-COBOL (Common Business-Oriented Language) is a compiled, imperative language designed for business, finance, and administrative processing across enterprise and mainframe systems. Engineered for high-precision decimal arithmetic, fixed-width file layouts, and reliable batch/transactional execution, COBOL powers core banking infrastructure, insurance backends, and government systems worldwide. This list is intended for mainframe engineers, enterprise software developers, modernization specialists, and systems programmers.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Compilers & Runtimes
 
