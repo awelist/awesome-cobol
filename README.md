@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of resources for COBOL, open-source compilers, mainframe emulators, database connectivity engines, copybook processing, IDE extensions, and legacy modernization frameworks.
 
 COBOL (Common Business-Oriented Language) is a compiled, imperative language designed for business, finance, and administrative processing across enterprise and mainframe systems. Engineered for high-precision decimal arithmetic, fixed-width file layouts, and reliable batch/transactional execution, COBOL powers core banking infrastructure, insurance backends, and government systems worldwide. This list is intended for mainframe engineers, enterprise software developers, modernization specialists, and systems programmers.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -46,7 +46,7 @@ Tools, preprocessors, and middleware for querying databases and parsing fixed-wi
 - [esqlOC](https://github.com/esqloc/esqloc) — Embedded SQL preprocessor enabling GnuCOBOL programs to interact with PostgreSQL, MariaDB, SQLite, and DB2.
 - [Cobxref](https://sourceforge.net/projects/cobxref/) — Open-source cross-reference utility for GnuCOBOL that parses source files and copybooks to trace variable definitions and procedure usages.
 - [COBOL Copybook Parser](https://github.com/cbparser) — Open-source utilities for converting fixed-width COBOL copybook layouts into JSON, CSV, and XML formats.
-- [Mainframe KIT Copybook Viewer](https://mainframekit.com/tools/copybook-viewer/) - Browser-based COBOL copybook viewer that displays field positions, lengths, data types, and record layouts, with IBM-referenced storage calculations and local processing.
+- [Mainframe KIT Copybook Viewer](https://mainframekit.com/tools/copybook-viewer/) — Browser-based COBOL copybook viewer that displays field positions, lengths, data types, and record layouts, with IBM-referenced storage calculations and local processing.
 
 ## IDE Extensions & Developer Tools
 
@@ -64,9 +64,9 @@ Code editors, static analyzers, and test suites supporting modern REPL and CI/CD
 
 ## Related Awesome Lists
 
-- [Awesome Java](https://github.com/brandonhimpfen/awesome-java) — High-performance JVM libraries, concurrency toolkits, and object-oriented frameworks.
-- [Awesome Open Source](https://github.com/brandonhimpfen/awesome-open-source) — Guidelines, licensing models, and project governance for open software repositories.
-- [Awesome Infrastructure Monitoring](https://github.com/brandonhimpfen/awesome-infrastructure-monitoring) — Observability tools, metrics collection engines, and alert pipelines.
+- [Awesome Java](https://github.com/awelist/awesome-java) — High-performance JVM libraries, concurrency toolkits, and object-oriented frameworks.
+- [Awesome Open Source](https://github.com/awelist/awesome-open-source) — Guidelines, licensing models, and project governance for open software repositories.
+- [Awesome Infrastructure Monitoring](https://github.com/awelist/awesome-infrastructure-monitoring) — Observability tools, metrics collection engines, and alert pipelines.
 
 ## Contribute
 
